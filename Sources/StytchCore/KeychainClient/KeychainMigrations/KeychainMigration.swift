@@ -12,6 +12,8 @@ extension KeychainClient {
             KeychainMigration2.self,
             KeychainMigration3.self,
             KeychainMigration4.self,
+            // Named, not numbered: the type name is its run-once flag and must not collide with a future upstream migration
+            KeychainMigrationEncryptionKeyThisDeviceOnly.self,
         ]
     }
 }
