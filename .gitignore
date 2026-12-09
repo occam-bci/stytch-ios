@@ -54,3 +54,9 @@ Stytch/DemoApps/StytchDemo/macOS/macOS.entitlements
 .mint/
 .bundle/
 vendor/
+
+# Local agent knowledge files
+/AGENTS.md
+/CLAUDE.md
+/MEMORY.md
+/.knowledge/
